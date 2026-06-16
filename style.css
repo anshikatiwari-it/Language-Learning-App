@@ -1,0 +1,9 @@
+body { font-family: 'Helvetica Neue', sans-serif; background: #F2F2F7; margin: 0; display: flex; justify-content: center; }
+.app-container { width: 100%; max-width: 400px; background: white; min-height: 100vh; padding: 20px; box-shadow: 0 0 10px rgba(0,0,0,0.05); }
+header { text-align: center; color: #007AFF; padding: 30px 0; }
+.menu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+.card { background: #fff; border: 1px solid #E5E5EA; padding: 20px; border-radius: 15px; text-align: center; cursor: pointer; transition: 0.2s; }
+.card:hover { transform: translateY(-3px); border-color: #007AFF; }
+.card i { font-size: 24px; color: #007AFF; margin-bottom: 10px; }
+.flashcard-box { background: #007AFF; color: white; padding: 60px 20px; border-radius: 20px; text-align: center; margin: 30px 0; font-size: 32px; font-weight: bold; }
+button { background: #007AFF; color: white; border: none; padding: 15px; width: 100%; border-radius: 10px; font-size: 16px; cursor: pointer; }

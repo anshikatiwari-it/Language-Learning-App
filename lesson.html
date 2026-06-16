@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Lessons</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+            margin:0;
+            padding:20px;
+        }
+
+        h1{
+            text-align:center;
+            color:#333;
+        }
+
+        .lesson-card{
+            background:white;
+            margin:15px auto;
+            padding:15px;
+            max-width:500px;
+            border-radius:10px;
+            box-shadow:0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .word{
+            font-size:24px;
+            font-weight:bold;
+            color:#2196F3;
+        }
+
+        .translation{
+            font-size:20px;
+            color:#4CAF50;
+            margin-top:10px;
+        }
+
+        button{
+            margin-top:10px;
+            padding:10px 15px;
+            border:none;
+            border-radius:5px;
+            background:#2196F3;
+            color:white;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#1976D2;
+        }
+
+        .back-btn{
+            display:block;
+            width:120px;
+            margin:20px auto;
+            text-align:center;
+            text-decoration:none;
+            background:#4CAF50;
+            color:white;
+            padding:10px;
+            border-radius:5px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>📚 Daily Vocabulary Lesson</h1>
+
+<div class="lesson-card">
+    <div class="word">Apple</div>
+    <div class="translation">सेब</div>
+    <button onclick="speakWord('Apple')">🔊 Pronounce</button>
+</div>
+
+<div class="lesson-card">
+    <div class="word">Water</div>
+    <div class="translation">पानी</div>
+    <button onclick="speakWord('Water')">🔊 Pronounce</button>
+</div>
+
+<div class="lesson-card">
+    <div class="word">Book</div>
+    <div class="translation">किताब</div>
+    <button onclick="speakWord('Book')">🔊 Pronounce</button>
+</div>
+
+<div class="lesson-card">
+    <div class="word">School</div>
+    <div class="translation">विद्यालय</div>
+    <button onclick="speakWord('School')">🔊 Pronounce</button>
+</div>
+
+<a href="index.html" class="back-btn">⬅ Home</a>
+
+<script>
+function speakWord(word){
+    let speech = new SpeechSynthesisUtterance(word);
+    speech.lang = "en-US";
+    window.speechSynthesis.speak(speech);
+}
+</script>
+
+</body>
+</html>

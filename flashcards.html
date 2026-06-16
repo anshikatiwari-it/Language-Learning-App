@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <button onclick="location.href='index.html'" style="background:none; color:#007AFF; text-align:left; padding:0;">← Back</button>
+        <div class="flashcard-box" id="display">Loading...</div>
+        <p id="translation" style="text-align:center; color:#8E8E93; font-size:18px;">Click next to start</p>
+        <button onclick="nextWord()" style="margin-bottom:10px;">Next Word</button>
+        <button onclick="pronounce()" style="background:#34C759;">🔊 Listen</button>
+    </div>
+
+    <script src="js/app.js"></script>
+    <script>
+        let i = 0;
+        function updateUI() {
+            document.getElementById('display').innerText = vocabulary[i].word;
+            document.getElementById('translation').innerText = vocabulary[i].translation;
+        }
+        function nextWord() {
+            i = (i + 1) % vocabulary.length;
+            updateUI();
+        }
+        function pronounce() {
+            speak(vocabulary[i].word);
+        }
+        updateUI();
+    </script>
+</body>
+</html>
